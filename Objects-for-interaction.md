@@ -11,4 +11,4 @@ Este debe ser el destornillador de Morado...
 ¿Qué hacen estos tornillos aquí? 
 
 ### Golden Key
-¿Y esta llave? (This object is special as it can be used, unlike the rest). 
+¿Y esta llave?
