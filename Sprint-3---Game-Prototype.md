@@ -14,11 +14,15 @@ Technically speaking, a new script was developed called "Dialogue manager", NPC 
 
 Some objects in the factory are relevant to finding out who the killer is. Characters will talk about them but not tell you exactly where they are located. Once you found them, you can interact with them and relevant information will appear on screen. Some of them can also be used in the scene. 
 
+Technically speaking, this required many scripts. The same canvas used for the dialogues with the characters was used here, only hiding the necessary parts (icon and response panel). To interact, you will only have to look straight at them for a second and the information will appear on screen. 
+
 ## Sound effects ##
 
 Different sound effects were included in this sprint. We have used a python script to make the character voices when the speak, simulating those of "Animal Crossing". Summing up, as we don't want to make any spoilers, we have included sounds in the outside of the factory, and also in several objects (clocks, cars, water, among many others). 
 
 ## Lightning ##
+
+## Mini - Games
 
 
 ***
