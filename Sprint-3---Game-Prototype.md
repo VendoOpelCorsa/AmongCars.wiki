@@ -3,13 +3,15 @@ For this sprint, the work division is as follows:
 * Interaction with objects: Marcos Álvarez and Marcos Matilla.
 * Lightning: Marcial Rico.
 * Sound Effects: Rubén Pardiño. 
-* Mini-games: Marcos Matilla, Sofía Martín and Sara García.
-* Accusing Menu: Marcos Matilla, Sofía Martín and Sara García.
+* Mini-games: Marcos Matilla, Sofía Martín, Sara García, Marcial Rico.
+* Accusing Menu & Sanity bar: Marcos Matilla, Sofía Martín and Sara García.
+* Task Manager & Clues: Sara García.
+* Overall controls: Marcos Álvarez.
 
 
 ## Dialogue between NPCs ##
 
-In this sprint we have created all the NPC files and sprites needed to have a proper interaction with each character. As of now, you can interact with any of the characters in the scene. You will be able to answer to some of them choosing between 3 responses and keep a small conversation to gather evidence and knowledge about what is going on between the members of the factory. Each of the responses are chosen using the keyboard letters I,O,P or with the gamepad using up, right and left arrows. To talk to characters, you must find and reach them in the scene. In this moment, you have as many interactions with the characters as you want, but they will always say the same. This is to be upgraded in the upcoming weeks, giving 3 different rounds of conversation. 
+In this sprint we have created all the NPC files and sprites needed to have a proper interaction with each character. As of now, you can interact with any of the characters in the scene. You will be able to answer to some of them choosing between 3 responses and keep a small conversation to gather evidence and knowledge about what is going on between the members of the factory. Each of the responses are chosen using the keyboard letters I,O,P or with the gamepad using up, right and left arrows. To talk to characters, you must find and reach them in the scene. There are two round of conversation, meaning when you reach one character the first time it will say one thing and when you reach a second time it will say a different one. This goes on loop so the conversations repeat themselves so the player has a chance of answering all the options provided. 
 
 Technically speaking, a new script was developed called "Dialogue manager", NPC files, sprites and a canvas (dialogue and response panels, buttons, text and icon) was created and properly sized to fit the screen in VR. The icons are also hand made using Procreate. 
 
@@ -21,14 +23,40 @@ Technically speaking, this required many scripts. The same canvas used for the d
 
 ## Sound effects ##
 
-Different sound effects were included in this sprint. We have used a python script to make the character voices when the speak, simulating those of "Animal Crossing". Summing up, as we don't want to make any spoilers, we have included sounds in the outside of the factory, and also in several objects (clocks, cars, water, among many others). 
+Different sound effects were included in this sprint. We have used a python script to make the character voices when the speak, simulating those of "Animal Crossing". Summing up, as we don't want to make any spoilers, we have included sounds in the outside of the factory, and also in several objects (clocks, cars, water, among many others). Jacinto also makes sounds while walking. 
 
 ## Lightning ##
 
 ## Mini - Games
+### Simon Says
+To sync up the generators in the back of the factory, Jacinto must successfully play Simon Says for a total of 3 rounds. He only has one chance to fail, and if he fails his sanity will reduce. 
+
+New canvas and script "Simon" were created, as well as a platform on the ground to start the game. 
+
+### Labyrinth
+The boss owns a laptop that contains a Labyrinth, that you must solve to regain some sanity. Some of the main characters will indicate that there is something strange in the boss' office. Once you are inside, you can't get out until you finish it. 
+
+A complete new scene was created for this game, and Jacinto can teleport using the spheres scattered around the place. 
+
+### Unlocking Door
+To get to the main office, you need a key, that is placed somewhere in the factory grounds. Once you find it, you can unlock this door and have access to the laptop and cellphone. 
+
+This is made using a simple script. 
+
+## Task Manager & Clues
+Every 5 minutes a message from Naranja will appear on screen. She will be ordering you to go get some work done (mini-games) or give you some clues about where different items are located. It stays on screen for 5 seconds and then disappears. 
+
+This was made creating a new canvas and a simple script. 
 
 ## Accusing menu
+To win the game, you must make the right accusation using the cellphone. Jacinto must be right when choosing the killer's name and weapon used to kill Verde. If you fail, you lose sanity. If you are right, the game ends. 
 
+A new canvas and script were created. 
+
+## Sanity
+Jacinto has a level of sanity, which means he will go crazy as he fails games or accusations. There are 3 chances to fail, meaning there are 3 levels of sanity. Each time you fail, the level goes down. Once Jacinto has no sanity, the game ends. You can see it at the top left of the screen. 
+
+A new canvas and script were created. 
 ***
 
 Will be updated as we work on it! - Total WIP. 
