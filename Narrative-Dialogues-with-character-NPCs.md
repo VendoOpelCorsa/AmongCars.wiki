@@ -3,6 +3,12 @@
 ### Rosita: 
 Ay Jaci, qué horror. No me creo lo que ha pasado con Verde. Encima con la semana que llevaba, que Naranja no lo dejaba en paz, todo el día gritándole, pobrecillo.
 
+| Respuesta                 | Rosita                                                                                              |
+|---------------------------|-----------------------------------------------------------------------------------------------------|
+| Tranquila, todo va a estar bien | Tú que sabes. Hay un asesino suelto, UN ASESINO                                               |
+| ¿Qué tal el trabajo?      | Perfecto, perfecto. Sin problemas
+| Añil se comporta de forma extraña | Todo el rato, ni respirar le dejaba 
+
 ### Naranja: 
 
 ¿Ya te han contado que discutí con Verde no? Era de esperar. Pero como no le voy a reñir, si es un inútil. Bueno, era…
@@ -27,7 +33,7 @@ Bua chaval, menuda liada eh
 Hola Jacinto, ¿cómo estás? Yo fatal. Hoy por la mañana estaba criticando a Verde porque no vino a ayudarme con los preparativos y era porque… no puedo ni decirlo en voz alta.
 
 | Respuesta               | Turquesa                                                                                                                            |
-|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+|-------------------------|----------------------------------------------------------------------------------------------------------------------------|
 | Nadie se esperaba esto  | Cómo alguien puede ser capaz de hacer semejante atrocidad…                                                                          |
 | Mejor te dejo tranquilo | Sí, no te preocupes. Vuelve al trabajo si no quieres tener a Naranja todo el día encima de ti.  No hay quien la aguante estos días. |
 | ¿Oye has viso a Añil?   | Está en la cafetería. Pero no sé, desde lo de Rosa está raro.No habla con nadie.                                                    |
@@ -51,7 +57,7 @@ Nunca me ha gustado esa decoración. Todos esos cuchillos ahí clavados… me pa
 
 | Respuesta                         | Rosita                                                                                                                |
 |-----------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| ¿No notas algo raro?              | Como si tener cuchillos en la pared fuese normal. La llave inglesa que encontré es  mucho mejor, más bonita y pesada. |
+| ¿No notas algo raro?              | Como si tener cuchillos en la pared fuese normal. Por cierto, ¡mira qué llave inglesa me encontré! ¿A qué es monísima?|
 | ¿Tú salías con Verde no?          | Sí, bueno no. No era nada serio, además era bastante tóxico y me enfadaba mucho.                                      |
 | Añil se comporta de forma extraña | El pobre no pasa página, pero la vida sigue y hay que adaptarse.                                                      |
 
@@ -83,7 +89,7 @@ Ah, eres tú. Pensé que sería Rosita. Me dijo que quería comentar unos detall
 |-------------------------|------------------------------------------------------------------------------------------------------------|
 | Tampoco la veo tan mal… | Disimula muy bien, pero antes creo que la vi llorando                                                      |
 | En cuanto a Añil…       | ¿Conseguiste hablar con él? No habla con nadie, sólo con Morado . Está hecho polvo, Rosa no tiene corazón. |
-| ¿Necesitas algo?        | Hombre, a ver si me acercas un destornillador del taller.                                                  |
+| ¿Necesitas algo?        | Hombre, si me acercas una fregona...                                                  |
 
 ### Añil
 
