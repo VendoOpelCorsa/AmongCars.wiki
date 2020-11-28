@@ -28,5 +28,5 @@ In this page all the keys and combinations used in this game are explained.
 * Keyboard: e
 
 ## Acusing
-* Gamepad:
-* Keyboard: up, down, right, left
+* Gamepad: WIP
+* Keyboard: i (murderer left), o (murderer right), p (weapon left), l (weapon right). Enter for accusation. 
