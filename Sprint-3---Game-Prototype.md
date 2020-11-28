@@ -3,6 +3,9 @@ For this sprint, the work division is as follows:
 * Interaction with objects: Marcos Álvarez and Marcos Matilla.
 * Lightning: Marcial Rico.
 * Sound Effects: Rubén Pardiño. 
+* Mini-games: Marcos Matilla, Sofía Martín and Sara García.
+* Accusing Menu: Marcos Matilla, Sofía Martín and Sara García.
+
 
 ## Dialogue between NPCs ##
 
@@ -24,6 +27,7 @@ Different sound effects were included in this sprint. We have used a python scri
 
 ## Mini - Games
 
+## Accusing menu
 
 ***
 
