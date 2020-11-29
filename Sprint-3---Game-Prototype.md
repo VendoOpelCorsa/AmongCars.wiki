@@ -40,7 +40,7 @@ The boss owns a laptop that contains a Labyrinth, that you must solve to regain 
 A complete new scene was created for this game, and Jacinto can teleport using the spheres scattered around the place. 
 
 ### Unlocking Door
-To get to the main office, you need a key, that is placed somewhere in the factory grounds. Once you find it, you can unlock this door and have access to the laptop and cellphone. 
+To get to the main office you need a key that is placed somewhere in the factory grounds. Once you find it, you can unlock this door and have access to the main office. 
 
 This is made using a simple script. 
 
