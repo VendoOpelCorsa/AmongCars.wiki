@@ -33,12 +33,12 @@ The lightning of the whole scene was also changed in order to reduce visibility 
 
 ## Mini - Games
 ### Simon Says
-To sync up the generators in the back of the factory, Jacinto must successfully play Simon Says for a total of 3 rounds. He only has one chance to fail, and if he fails his sanity will reduce. 
+To sync up the generators in the back of the factory, Jacinto must successfully play Simon Says for a total of 4 rounds. He only has one chance to fail, and if he fails his sanity will reduce. 
 
 New canvas and script "Simon" were created, as well as a platform on the ground to start the game. 
 
 ### Labyrinth
-The boss owns a laptop that contains a Labyrinth, that you must solve to regain sanity. Some of the main characters will indicate that there is something strange in the boss' office. Once you are inside, you can't get out until you finish it. 
+There is a laptop that contains a Labyrinth, if you solve it all your sanity will come back. Some of the main characters will indicate where it is located. Once you are inside, you can't get out until you finish it. 
 
 A complete new scene was created for this game, and Jacinto can teleport using the spheres scattered around the place. 
 
