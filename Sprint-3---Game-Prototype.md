@@ -1,7 +1,7 @@
 For this sprint, the work division is as follows:
 * Dialogue between NPCs: Sofía Martín and Sara García. 
 * Interaction with objects: Marcos Álvarez and Marcos Matilla.
-* Lightning & Main Menu: Marcial Rico.
+* Lighting & Main Menu: Marcial Rico.
 * Sound Effects: Rubén Pardiño. 
 * Mini-games: Marcos Matilla, Sofía Martín, Sara García, Marcial Rico.
 * Accusing Menu & Sanity bar: Marcos Matilla, Sofía Martín and Sara García.
@@ -26,10 +26,10 @@ Technically speaking, this required many scripts. The same canvas used for the d
 
 Different sound effects were included in this sprint. We have used a python script to make the character voices when the speak, simulating those of "Animal Crossing". Summing up, as we don't want to make any spoilers, we have included sounds in the outside of the factory, and also in several objects (clocks, cars, water, among many others). Jacinto also makes sounds while walking. Also sound effects were added to the Augmented Reality side project "AmongCarsCharacters". 
 
-## Lightning ##
-For the Illumination settings we used some of the different lightning elements native to the Unity Engine. Those have been combined with external Assets in order to provide the scene with the adecuate illumination according to the context. For many of the light sources we used Area Light effects and for the parts that needed a special focus we added Spotlights. The combination of these two creates the illusion of car lights and the industrial lamps. The flaslight that Jacinto uses also is a Spotlight and is controlled by a script that toggles it on and off. This flashlight can fail to boot sometimes since it is suppose to be an old unit and it can fail.
+## Lighting ##
+For the Illumination settings we used some of the different lighting elements native to the Unity Engine. Those have been combined with external Assets in order to provide the scene with the adecuate illumination according to the context. For many of the light sources we used Area Light effects and for the parts that needed a special focus we added Spotlights. The combination of these two creates the illusion of car lights and the industrial lamps. The flaslight that Jacinto uses also is a Spotlight and is controlled by a script that toggles it on and off. This flashlight can fail to boot sometimes since it is suppose to be an old unit and it can fail.
 
-The lightning of the whole scene was also changed in order to reduce visibility and create the sense of being in the dark. The combination of all the factors metioned previously allows us to convey the feeling of being in a thiller adventure setting.
+The lighting of the whole scene was also changed in order to reduce visibility and create the sense of being in the dark. The combination of all the factors metioned previously allows us to convey the feeling of being in a thiller adventure setting.
 
 ## Mini - Games
 ### Simon Says
