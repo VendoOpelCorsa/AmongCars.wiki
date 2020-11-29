@@ -14,17 +14,17 @@ For this sprint, the work division is as follows:
 
 In this sprint we have created all the NPC files and sprites needed to have a proper interaction with each character. As of now, you can interact with any of the characters in the scene. You will be able to answer to some of them choosing between 3 responses and keep a small conversation to gather evidence and knowledge about what is going on between the members of the factory. Each of the responses are chosen using the keyboard letters I,O,P or with the gamepad using up, right and left arrows. To talk to characters, you must find and reach them in the scene. There are two round of conversation, meaning when you reach one character the first time it will say one thing and when you reach a second time it will say a different one. This goes on loop so the conversations repeat themselves so the player has a chance of answering all the options provided. 
 
-Technically speaking, a new script was developed called "Dialogue manager", NPC files, sprites and a canvas (dialogue and response panels, buttons, text and icon) was created and properly sized to fit the screen in VR. The icons are also hand made using Procreate. 
+Technically speaking, new scripts were developed called "Dialogue manager" and "NPC", NPC files, sprites and a canvas (dialogue and response panels, buttons, text and icon) was created and properly sized to fit the screen in VR. The icons are also hand made using Procreate. 
 
 ## Interaction with objets ##
 
-Some objects in the factory are relevant to finding out who the killer is. Characters will talk about them but not tell you exactly where they are located. Once you found them, you can interact with them and relevant information will appear on screen. Some of them can also be used in the scene. 
+Some objects in the factory are relevant to finding out who the killer is. Characters will talk about them but not tell you exactly where they are located. Once you find them, you can interact with them and relevant information will appear on screen. Some of them can also be used in the scene. 
 
 Technically speaking, this required many scripts. The same canvas used for the dialogues with the characters was used here, only hiding the necessary parts (icon and response panel). To interact, you will only have to look straight at them for a second and the information will appear on screen. 
 
 ## Sound effects ##
 
-Different sound effects were included in this sprint. We have used a python script to make the character voices when the speak, simulating those of "Animal Crossing". Summing up, as we don't want to make any spoilers, we have included sounds in the outside of the factory, and also in several objects (clocks, cars, water, among many others). Jacinto also makes sounds while walking. 
+Different sound effects were included in this sprint. We have used a python script to make the character voices when the speak, simulating those of "Animal Crossing". Summing up, as we don't want to make any spoilers, we have included sounds in the outside of the factory, and also in several objects (clocks, cars, water, among many others). Jacinto also makes sounds while walking. Also sound effects were added to the Augmented Reality side project "AmongCarsCharacters". 
 
 ## Lightning ##
 
@@ -35,12 +35,12 @@ To sync up the generators in the back of the factory, Jacinto must successfully 
 New canvas and script "Simon" were created, as well as a platform on the ground to start the game. 
 
 ### Labyrinth
-The boss owns a laptop that contains a Labyrinth, that you must solve to regain some sanity. Some of the main characters will indicate that there is something strange in the boss' office. Once you are inside, you can't get out until you finish it. 
+The boss owns a laptop that contains a Labyrinth, that you must solve to regain sanity. Some of the main characters will indicate that there is something strange in the boss' office. Once you are inside, you can't get out until you finish it. 
 
 A complete new scene was created for this game, and Jacinto can teleport using the spheres scattered around the place. 
 
 ### Unlocking Door
-To get to the main office you need a key that is placed somewhere in the factory grounds. Once you find it, you can unlock this door and have access to it. 
+To get to the main office you need a key that is placed somewhere in the factory grounds. Once you find it, you can unlock this door and enter the room. 
 
 This is made using a simple script. 
 
