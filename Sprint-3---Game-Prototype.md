@@ -1,12 +1,13 @@
 For this sprint, the work division is as follows:
 * Dialoge between NPCs: Sofía Martín and Sara García. 
 * Interaction with objects: Marcos Álvarez and Marcos Matilla.
-* Lightning: Marcial Rico.
+* Lightning & Main Menu: Marcial Rico.
 * Sound Effects: Rubén Pardiño. 
 * Mini-games: Marcos Matilla, Sofía Martín, Sara García, Marcial Rico.
 * Accusing Menu & Sanity bar: Marcos Matilla, Sofía Martín and Sara García.
 * Task Manager & Clues: Sara García.
 * Overall controls: Marcos Álvarez.
+* Augmented Reality character view: Marcos Matilla. See project [here](https://github.com/VendoOpelCorsa/AmongCarsCharacters)
 
 
 ## Dialogue between NPCs ##
@@ -57,6 +58,12 @@ A new canvas and script were created.
 Jacinto has a level of sanity, which means he will go crazy as he fails games or accusations. There are 3 chances to fail, meaning there are 3 levels of sanity. Each time you fail, the level goes down. Once Jacinto has no sanity, the game ends. You can see it at the top left of the screen. 
 
 A new canvas and script were created. 
+
+# Augmented Reality side project
+We made a side project (will lated be integrated in this one) where you can have a look at all the characters using augmented reality. All of them have an animation assigned, and a personal ID card showing interesting information about them. 
+
+We used Vuforia for this project, the animations were downloaded from Mixamo and all images and characters were hand made. Latest release with .apk linked can be downloaded [here](https://github.com/VendoOpelCorsa/AmongCarsCharacters/releases/tag/2).
+
 ***
 
 Will be updated as we work on it! - Total WIP. 
