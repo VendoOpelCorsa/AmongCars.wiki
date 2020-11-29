@@ -7,7 +7,7 @@ For this sprint, the work division is as follows:
 * Accusing Menu & Sanity bar: Marcos Matilla, Sofía Martín and Sara García.
 * Task Manager & Clues: Sara García.
 * Overall controls: Marcos Álvarez.
-* Augmented Reality character view: Marcos Matilla. See project [here](https://github.com/VendoOpelCorsa/AmongCarsCharacters)
+* **Augmented Reality character view**: Marcos Matilla. See project [here](https://github.com/VendoOpelCorsa/AmongCarsCharacters)
 
 
 ## Dialogue between NPCs ##
