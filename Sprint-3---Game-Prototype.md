@@ -31,6 +31,9 @@ For the Illumination settings we used some of the different lighting elements na
 
 The lighting of the whole scene was also changed in order to reduce visibility and create the sense of being in the dark. The combination of all the factors metioned previously allows us to convey the feeling of being in a thiller adventure setting.
 
+## Main Menu ##
+The Main menu is the first screen of the game you can see as soon a you start it. It shows a quick preview of the characters and you can start the main campaign by pressing Start on the gamepad or Right Shift on the editor.
+
 ## Mini - Games
 ### Simon Says
 To sync up the generators in the back of the factory, Jacinto must successfully play Simon Says for a total of 4 rounds. He only has one chance to fail, and if he fails his sanity will reduce. 
