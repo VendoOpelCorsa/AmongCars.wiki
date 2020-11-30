@@ -8,6 +8,7 @@ In this page all the keys and combinations used in this game are explained.
 * XRController: Primary2DAxis.
 
 ## Look
+* Mouse
 * Gamepad: Right Stick
 * XR pointer
 
