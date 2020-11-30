@@ -2,7 +2,7 @@ In this page all the keys and combinations used in this game are explained.
 
 ## Movement
 
-* Keyboard: WASD + arrows/mouse
+* Keyboard: WASD + arrows
 * Gamepad: Left Stick
 * Joystick 
 * XRController: Primary2DAxis.
