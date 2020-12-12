@@ -7,7 +7,7 @@ Ay Jaci, qué horror. No me creo lo que ha pasado con Verde. Encima con la seman
 |---------------------------|-----------------------------------------------------------------------------------------------------|
 | Tranquila, todo va a estar bien | Tú que sabes. Hay un asesino suelto, UN ASESINO                                               |
 | ¿Qué tal el trabajo?      | Perfecto, perfecto. Sin problemas
-| Añil se comporta de forma extraña | Todo el rato, ni respirar le dejaba 
+| ¿Dices que le gritaba? | Todo el rato, ni respirar le dejaba 
 
 ### Naranja: 
 
